@@ -1,0 +1,11 @@
+demo/muduo/client
+demo/muduo/server
+source/test/test1/client
+source/test/test1/server
+source/test/test2/reg_server
+source/test/test2/rpc_client
+source/test/test2/rpc_server
+source/test/test3/publish_client
+source/test/test3/server
+source/test/test3/subscribe_client
+*.o
